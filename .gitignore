@@ -1,0 +1,20 @@
+# Python 编译缓存
+__pycache__/
+*.pyc
+
+# 虚拟环境
+venv/
+env/
+.venv/
+
+# PyInstaller 
+build/
+dist/
+*.spec
+
+# IDE 配置
+.vscode/
+.idea/
+
+# Excel 临时文件
+~$*.xlsx
